@@ -22,11 +22,10 @@
 <!-- waka-box start -->
 #### 📊 Weekly development breakdown
 ```text
-Other      1 hr 14 mins   ██████████▎░░░░░░░░░░  49.4%
-Markdown   28 mins        ███▉░░░░░░░░░░░░░░░░░  19.0%
-TypeScript 22 mins        ███▏░░░░░░░░░░░░░░░░░  15.2%
-JavaScript 22 mins        ███░░░░░░░░░░░░░░░░░░  14.8%
-INI        0 secs         ▏░░░░░░░░░░░░░░░░░░░░   0.6%
+Other      26 mins        █████████▊░░░░░░░░░░░  46.8%
+Markdown   15 mins        █████▌░░░░░░░░░░░░░░░  26.4%
+TypeScript 14 mins        █████▍░░░░░░░░░░░░░░░  25.9%
+CSS        0 secs         ▏░░░░░░░░░░░░░░░░░░░░   0.9%
 ```
 <!-- waka-box end -->
 

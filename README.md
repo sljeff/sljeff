@@ -22,8 +22,8 @@
 <!-- waka-box start -->
 #### 📊 Weekly development breakdown
 ```text
-Markdown   14 mins        █████████████░░░░░░░░  62.2%
-Other      8 mins         ███████▉░░░░░░░░░░░░░  37.8%
+Markdown   1 min          ██████████████▌░░░░░░  69.3%
+Other      0 secs         ██████▍░░░░░░░░░░░░░░  30.7%
 ```
 <!-- waka-box end -->
 

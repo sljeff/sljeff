@@ -22,11 +22,11 @@
 <!-- waka-box start -->
 #### 📊 Weekly development breakdown
 ```text
-Other      5 hrs 18 mins  ██████████████░░░░░░░  67.1%
-Markdown   1 hr 15 mins   ███▎░░░░░░░░░░░░░░░░░  16.0%
-Python     59 mins        ██▋░░░░░░░░░░░░░░░░░░  12.6%
-HTML       14 mins        ▋░░░░░░░░░░░░░░░░░░░░   3.0%
-JSON       3 mins         ▏░░░░░░░░░░░░░░░░░░░░   0.7%
+Other      7 hrs 5 mins   ████████████████▍░░░░  78.4%
+Python     59 mins        ██▎░░░░░░░░░░░░░░░░░░  11.0%
+Markdown   38 mins        █▌░░░░░░░░░░░░░░░░░░░   7.2%
+YAML       13 mins        ▌░░░░░░░░░░░░░░░░░░░░   2.4%
+HTML       3 mins         ▏░░░░░░░░░░░░░░░░░░░░   0.7%
 ```
 <!-- waka-box end -->
 

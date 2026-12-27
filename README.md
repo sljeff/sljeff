@@ -22,11 +22,11 @@
 <!-- waka-box start -->
 #### 📊 Weekly development breakdown
 ```text
-Other      52 hrs 12 mins ███████████████████▊░  94.0%
-Image (... 45 mins        ▎░░░░░░░░░░░░░░░░░░░░   1.4%
-Markdown   42 mins        ▎░░░░░░░░░░░░░░░░░░░░   1.3%
-JavaScript 42 mins        ▎░░░░░░░░░░░░░░░░░░░░   1.3%
-Image (... 33 mins        ▏░░░░░░░░░░░░░░░░░░░░   1.0%
+Other      48 hrs         ██████████████████▉░░  90.1%
+Image (... 2 hrs 16 mins  ▉░░░░░░░░░░░░░░░░░░░░   4.3%
+Markdown   47 mins        ▎░░░░░░░░░░░░░░░░░░░░   1.5%
+JavaScript 41 mins        ▎░░░░░░░░░░░░░░░░░░░░   1.3%
+Image (... 41 mins        ▎░░░░░░░░░░░░░░░░░░░░   1.3%
 ```
 <!-- waka-box end -->
 
